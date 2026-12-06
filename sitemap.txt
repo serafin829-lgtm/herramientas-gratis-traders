@@ -124,7 +124,6 @@ herramienta/cryptoradar.html
 herramienta/mycelium.html
 herramienta/acrypto.html
 herramienta/wallmine.html
-herramienta/block-explorer.html
 herramienta/metamask.html
 herramienta/statoshi.html
 herramienta/ethplorer.html
