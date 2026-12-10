@@ -165,7 +165,6 @@ herramienta/cointester.html
 herramienta/frostbyte.html
 herramienta/tessera.html
 herramienta/atlasyield.html
-herramienta/pluralsight-course.html
 herramienta/ropsten-ethereum-faucet.html
 herramienta/portis.html
 herramienta/blockchannel.html
