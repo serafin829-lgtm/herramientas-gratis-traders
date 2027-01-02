@@ -100,7 +100,6 @@ herramienta/moonhash.html
 herramienta/onchainrisk-io.html
 herramienta/tradeaggregation.html
 herramienta/mkt-alerts.html
-herramienta/deepalpha.html
 herramienta/basana.html
 herramienta/octobot.html
 herramienta/octobot-script.html
